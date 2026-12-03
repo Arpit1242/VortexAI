@@ -7,6 +7,7 @@ import { addConversation, setConversations } from '../redux/conversationSlice'
 import { createConversation } from '../features/createConversation'
 import logOut from '../features/logOut'
 import { setUserData } from '../redux/userSlice'
+import { setSelectedConversation } from '../redux/conversationSlice'
 const SideBar = () => {
     const [collapsed,setCollapsed] = useState(false)
     const dispatch = useDispatch()

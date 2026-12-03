@@ -18,7 +18,7 @@ const conversationSlice = createSlice({
         state.conversations.unshift(action.payload)
        },
        setSelectedConversation:(state,action)=> {
-        state.selectedConversationconversations = action.payload
+        state.selectedConversation = action.payload
        }
 
    }
